@@ -6,51 +6,51 @@ document.addEventListener('DOMContentLoaded', function() {
     const projetsData = {
         'temtops': {
             titre: 'TempOps',
-            description: 'Application de signature électronique de documents avec modules de gestion et communication.',
+            description: 'Application de signature électronique de documents avec modules de gestion et communication. (Stage à Tempus Donum 2023-2024)',
             contexte: 'Créer une application pour signer électroniquement des documents puis à l\'avenir ajouter des modules de gestion des documents (partage de document) et module de communication.',
             categories: ['UI/UX Design'],
-            technologies: ['Figma', 'Adobe XD', 'Prototypage', 'Design System'],
+            technologies: ['Figma', 'Prototypage'],
             images: ['./img/projects/tempos1.png', './img/projects/tempos2.png', './img/projects/tempos3.png']
         },
         'gosafetrip': {
             titre: 'Gosafetrip',
-            description: 'Plateforme d\'assurance voyage intégrant l\'IA pour des services optimisés.',
+            description: 'Plateforme d\'assurance voyage intégrant l\'IA pour des services optimisés. (Stage à Tempus Donum 2023-2024)',
             contexte: 'Le but de la compagnie GOSAFETRIP est de développer un plan stratégique bien structuré couvrant les aspects clés de l\'assurance voyage, de l\'intelligence artificielle et des services associés. L\'objectif est de mettre en œuvre ce plan de manière à optimiser les différentes phases du projet.',
             categories: ['UI/UX Design'],
-            technologies: ['Figma', 'User Research', 'Wireframing', 'UI Design'],
+            technologies: ['Figma', 'Prototypage'],
             images: ['./img/projects/gosafetrip1.PNG', './img/projects/gosafetrip2.PNG', './img/projects/gosafetrip3.PNG']
         },
         'defi-assurance': {
             titre: 'Défi Assurance',
-            description: 'Accompagnement RH pour des contrats d\'assurance durable et responsable.',
+            description: 'Accompagnement RH pour des contrats d\'assurance durable et responsable. (Stage à Tempus Donum 2023-2024)',
             contexte: 'Consiste à accompagner les chefs d\'entreprise et les services RH dans l\'établissement de contrats d\'assurance durable et responsable, couvrant divers domaines tels que la mutuelle d\'entreprise, la prévoyance, la responsabilité civile professionnelle et l\'assurance de flotte automobile.',
             categories: ['UI/UX Design'],
-            technologies: ['Figma', 'User Flows', 'Mockups', 'Design Thinking'],
+            technologies: ['Figma', 'Prototypage'],
             images: ['./img/projects/defi1.png', './img/projects/defi2.png', './img/projects/defi3.png']
         },
         'ivak': {
             titre: 'i.vak',
-            description: 'Annuaire scolaire numérique avec site web administratif et application mobile publique.',
+            description: 'Annuaire scolaire numérique avec site web administratif et application mobile publique. (Stage à la DREN du Vakinankaratra 2025-2026)',
             contexte: 'La mission principale consistait à concevoir un annuaire scolaire numérique. Ce projet incluait le développement d\'un site web administratif et d\'une application mobile publique. Il répond à un besoin essentiel de centralisation et de modernisation de l\'information scolaire.',
             categories: ['Application Web', 'Mobile App'],
-            technologies: ['Figma', 'Vue.js', 'React Native', 'MySQL', 'PHP'],
+            technologies: ['Figma', 'Vue.js', 'Laravel', 'Bootstrap', 'Flutter', 'Dart', 'MySQL', 'PHP', 'OpenStreet Map'],
             images: ['./img/projects/ivak1.PNG', './img/projects/ivak2.PNG', './img/projects/ivak3.PNG']
         },
         'madassur': {
             titre: 'Mad\'Assur',
-            description: 'Plateforme digitale connectant entreprises et assureurs à Madagascar.',
+            description: 'Plateforme digitale connectant entreprises et assureurs à Madagascar. (Projet porte ouverte universitaire 2025 - Université de Vakinankaratra)',
             contexte: 'À Madagascar, les entreprises peinent à trouver une assurance adaptée à leurs besoins, tandis que les assureurs ont du mal à cibler leur clientèle. Les processus sont longs, peu transparents, et la communication est inefficace. Notre plateforme digitale connecte entreprises et assureurs à Madagascar pour faciliter la recherche, la comparaison et la souscription d\'assurances. Une solution intuitive, rapide et sécurisée pour découvrir les offres disponibles, comparer les meilleures assurances et échanger directement avec les assureurs.',
             categories: ['Application Web'],
-            technologies: ['Figma', 'Vue.js', 'Node.js', 'MySQL', 'API REST'],
+            technologies: ['Figma', 'HTML - CSS', 'Javascript', 'PHP', 'MySQL'],
             images: ['./img/projects/madassur1.png', './img/projects/madassur2.png', './img/projects/madassur3.png']
         },
         'ebookkely': {
             titre: 'e.book.kely',
-            description: 'Application mobile de réservation d\'hôtels à Vakinankaratra avec système de comparaison.',
+            description: 'Application mobile de réservation d\'hôtels à Vakinankaratra avec système de comparaison. (Projet de mémoire en vue de l\'obtention du diplôme de Licence 2025 - Université de Vakinankaratra)',
             contexte: 'Application mobile de réservation d\'hôtels à Vakinankaratra, avec système de comparaison des hôtels et interactions avec les hôtes.',
             categories: ['Application Mobile'],
-            technologies: ['Figma', 'React Native', 'Firebase', 'Google Maps API'],
-            images: ['./img/projects/ebook1.jpg', './img/projects/ebook2.jpg', './img/projects/ebook3.jpg']
+            technologies: ['React Native', 'PHP', 'MySQL', 'OpenStreet Map'],
+            images: ['./img/projects/ebook1.png', './img/projects/ebook2.jpg', './img/projects/ebook3.jpg']
         }
     };
     
