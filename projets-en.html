@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Manuela Rakotoarivony</title>
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/projets.css">
+    <link rel="stylesheet" href="./css/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Popup to view projects -->
+    <div id="projetPopup" class="projet-popup">
+        <div class="popup-overlay"></div>
+        <div class="popup-container-projet">
+            <div class="popup-header-projet">
+                <h3 id="popupProjetTitre"></h3>
+                <button class="popup-close-projet">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="popup-content-projet">
+                <!-- Image gallery -->
+                <div class="projet-gallery">
+                    <button class="gallery-nav gallery-prev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    
+                    <div class="gallery-container">
+                        <div class="gallery-track" id="galleryTrack">
+                            <!-- Images will be added dynamically -->
+                        </div>
+                    </div>
+                    
+                    <button class="gallery-nav gallery-next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <!-- Project information -->
+                <div class="projet-details">
+                    <div class="projet-categories-popup" id="popupCategories"></div>
+                    <p class="projet-description-popup" id="popupDescription"></p>
+                    <div class="projet-context">
+                        <h4>Context</h4>
+                        <p id="popupContexte"></p>
+                    </div>
+                    <div class="projet-technologies">
+                        <h4>Technologies used</h4>
+                        <div class="technologies-list" id="popupTechnologies"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="popup-footer-projet">
+                <div class="gallery-indicator">
+                    <span id="currentImage">1</span> / <span id="totalImages">3</span>
+                </div>
+                <!-- This div will be filled dynamically by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo and brand -->
+                <div class="logo-section">
+                    <div class="logo">
+                        <div class="logo-text">
+                            <h1 class="logo-title">Antsa Feno Fitia Manuela</h1>
+                            <p class="logo-subtitle">Developer & Designer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="projets.html" class="nav-link active">Projects</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    </ul>
+                    
+                    <!-- CTA Button -->
+                    <a href="projets.html" class="cta-button">View my projects</a>
+
+                    <!-- Mobile menu (hamburger) -->
+                    <div class="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </nav>
+            </div>
+
+            <!-- Mobile menu -->
+            <div class="mobile-menu">
+                <ul class="mobile-nav-list">
+                    <li class="mobile-nav-item"><a href="index.html" class="mobile-nav-link">Home</a></li>
+                    <li class="mobile-nav-item"><a href="projets.html" class="mobile-nav-link active">Projects</a></li>
+                    <li class="mobile-nav-item"><a href="about.html" class="mobile-nav-link">About</a></li>
+                </ul>
+                <a href="projets.html" class="mobile-cta-button">View my projects</a>
+            </div>
+        </div>
+        <div class="header-bottom-border"></div>
+    </header>
+
+    <!-- Projects Section -->
+    <main class="main-content">
+        <section class="projets-section" id="projets">
+            <div class="container">
+                <!-- Title and description -->
+                <div class="section-header">
+                    <h1 class="section-title">My Recent Projects</h1>
+                    <p class="section-subtitle">
+                        A selection of my projects in UI/UX Design, Web Applications and Mobile Applications
+                    </p>
+                </div>
+
+                <!-- Filters -->
+                <div class="filtres-container">
+                    <button class="filtre-btn active" data-filter="all">All</button>
+                    <button class="filtre-btn" data-filter="uiux">UI/UX Design</button>
+                    <button class="filtre-btn" data-filter="web">Web Application</button>
+                    <button class="filtre-btn" data-filter="mobile">Mobile Application</button>
+                </div>
+
+                <!-- Separator line -->
+                <div class="separator"></div>
+
+                <!-- Projects grid -->
+                <div class="projets-grid">
+                    <!-- Project 1: TempOps -->
+                    <article class="projet-card" data-category="uiux">
+                        <div class="projet-info">
+                            <div class="projet-header">
+                                <h3 class="projet-title">TempOps</h3>
+                                <div class="projet-categories">
+                                    <span class="categorie-tag">UI/UX Design</span>
+                                </div>
+                            </div>
+                            <p class="projet-description">
+                                Electronic document signature application with management and communication modules. (Internship at Tempus Donum 2023-2024)
+                            </p>
+                        </div>
+                        <div class="projet-visuel">
+                            <div class="projet-image">
+                                <div class="image-placeholder tempops">
+                                    <i class="fas fa-signature"></i>
+                                    <span>TempOps</span>
+                                </div>
+                                <div class="image-overlay">
+                                    <a href="#" class="voir-projet-btn" data-projet="temtops">View project <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Separator -->
+                    <div class="separator"></div>
+
+                    <!-- Project 2: Gosafetrip -->
+                    <article class="projet-card" data-category="uiux">
+                        <div class="projet-info">
+                            <div class="projet-header">
+                                <h3 class="projet-title">Gosafetrip</h3>
+                                <div class="projet-categories">
+                                    <span class="categorie-tag">UI/UX Design</span>
+                                </div>
+                            </div>
+                            <p class="projet-description">
+                                Travel insurance platform integrating AI for optimized services. (Internship at Tempus Donum 2023-2024)
+                            </p>
+                        </div>
+                        <div class="projet-visuel">
+                            <div class="projet-image">
+                                <div class="image-placeholder gosafetrip">
+                                    <i class="fas fa-plane"></i>
+                                    <span>Gosafetrip</span>
+                                </div>
+                                <div class="image-overlay">
+                                    <a href="#" class="voir-projet-btn" data-projet="gosafetrip">View project <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Separator -->
+                    <div class="separator"></div>
+
+                    <!-- Project 3: Défi Assurance -->
+                    <article class="projet-card" data-category="uiux">
+                        <div class="projet-info">
+                            <div class="projet-header">
+                                <h3 class="projet-title">Défi Assurance</h3>
+                                <div class="projet-categories">
+                                    <span class="categorie-tag">UI/UX Design</span>
+                                </div>
+                            </div>
+                            <p class="projet-description">
+                                HR support for sustainable and responsible insurance contracts. (Internship at Tempus Donum 2023-2024)
+                            </p>
+                        </div>
+                        <div class="projet-visuel">
+                            <div class="projet-image">
+                                <div class="image-placeholder defi-assurance">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>Défi Assurance</span>
+                                </div>
+                                <div class="image-overlay">
+                                    <a href="#" class="voir-projet-btn" data-projet="defi-assurance">View project <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Separator -->
+                    <div class="separator"></div>
+
+                    <!-- Project 4: i.vak -->
+                    <article class="projet-card" data-category="web">
+                        <div class="projet-info">
+                            <div class="projet-header">
+                                <h3 class="projet-title">i.vak</h3>
+                                <div class="projet-categories">
+                                    <span class="categorie-tag">Web Application</span>
+                                    <span class="categorie-tag">Mobile App</span>
+                                </div>
+                            </div>
+                            <p class="projet-description">
+                                Digital school directory with administrative website and public mobile application. (Internship at DREN Vakinankaratra 2025-2026)
+                            </p>
+                        </div>
+                        <div class="projet-visuel">
+                            <div class="projet-image">
+                                <div class="image-placeholder ivak">
+                                    <i class="fas fa-school"></i>
+                                    <span>i.vak</span>
+                                </div>
+                                <div class="image-overlay">
+                                    <a href="#" class="voir-projet-btn" data-projet="ivak">View project <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Separator -->
+                    <div class="separator"></div>
+
+                    <!-- Project 5: Mad'Assur -->
+                    <article class="projet-card" data-category="web">
+                        <div class="projet-info">
+                            <div class="projet-header">
+                                <h3 class="projet-title">Mad'Assur</h3>
+                                <div class="projet-categories">
+                                    <span class="categorie-tag">Web Application</span>
+                                </div>
+                            </div>
+                            <p class="projet-description">
+                                Digital platform connecting companies and insurers in Madagascar. (University open house project 2025 - University of Vakinankaratra)
+                            </p>
+                        </div>
+                        <div class="projet-visuel">
+                            <div class="projet-image">
+                                <div class="image-placeholder madassur">
+                                    <i class="fas fa-handshake"></i>
+                                    <span>Mad'Assur</span>
+                                </div>
+                                <div class="image-overlay">
+                                    <a href="#" class="voir-projet-btn" data-projet="madassur">View project <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Separator -->
+                    <div class="separator"></div>
+
+                    <!-- Project 6: e.book.kely -->
+                    <article class="projet-card" data-category="mobile">
+                        <div class="projet-info">
+                            <div class="projet-header">
+                                <h3 class="projet-title">e.book.kely</h3>
+                                <div class="projet-categories">
+                                    <span class="categorie-tag">Mobile Application</span>
+                                </div>
+                            </div>
+                            <p class="projet-description">
+                                Mobile application for hotel booking in Vakinankaratra with comparison system. (Thesis project for Bachelor's degree 2025 - University of Vakinankaratra)
+                            </p>
+                        </div>
+                        <div class="projet-visuel">
+                            <div class="projet-image">
+                                <div class="image-placeholder ebookkely">
+                                    <i class="fas fa-hotel"></i>
+                                    <span>e.book.kely</span>
+                                </div>
+                                <div class="image-overlay">
+                                    <a href="#" class="voir-projet-btn" data-projet="ebookkely">View project <i class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Bottom filters -->
+                <div class="filtres-bottom">
+                    <button class="filtre-bottom-btn active" data-filter="all">All</button>
+                    <button class="filtre-bottom-btn" data-filter="uiux">UI/UX Design</button>
+                    <button class="filtre-bottom-btn" data-filter="web">Web Application</button>
+                    <button class="filtre-bottom-btn" data-filter="mobile">Mobile Application</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Contact section -->
+                <div class="footer-section contact-section">
+                    <h3 class="footer-title">Contact</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-content">
+                                <p>manuelarakotoarivony@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-content">
+                                <p>+261 32 98 329 32</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-content">
+                                <p>0712 L 133 Ambavahadimangatsiaka, Antsirabe I, Madagascar</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Social networks section -->
+                <div class="footer-section social-section">
+                    <h3 class="footer-title">Follow me</h3>
+                    <div class="social-links">
+                        <a href="https://github.com/Antsa-Manuela" target="_blank" class="social-link" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/manuela-rakotoarivony" target="_blank" class="social-link" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:manuelarakotoarivony@gmail.com" class="social-link" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="./pdf/cv.pdf" download="CV_Manuela_Rakotoarivony.pdf" class="social-link" title="Download CV">
+                            <i class="fas fa-file-download"></i>
+                        </a>
+                    </div>
+                    <div class="copyright">
+                        <p>© 2025 Manuela Rakotoarivony</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/header.js"></script>
+    <script src="./js/projets.js"></script>
+    <script src="./js/contact.js"></script>
+</body>
+</html>

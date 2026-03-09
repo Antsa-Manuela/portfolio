@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Contact</title>
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="./css/contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo and brand -->
+                <div class="logo-section">
+                    <div class="logo">
+                        <div class="logo-text">
+                            <h1 class="logo-title">Antsa Feno Fitia Manuela</h1>
+                            <p class="logo-subtitle">Developer & Designer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="projets.html" class="nav-link">Projects</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    </ul>
+                    
+                    <!-- CTA Button -->
+                    <a href="projets.html" class="cta-button">View my projects</a>
+
+                    <!-- Mobile menu (hamburger) -->
+                    <div class="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </nav>
+            </div>
+
+            <!-- Mobile menu -->
+            <div class="mobile-menu">
+                <ul class="mobile-nav-list">
+                    <li class="mobile-nav-item"><a href="index.html" class="mobile-nav-link">Home</a></li>
+                    <li class="mobile-nav-item"><a href="projets.html" class="mobile-nav-link">Projects</a></li>
+                    <li class="mobile-nav-item"><a href="about.html" class="mobile-nav-link">About</a></li>
+                </ul>
+                <a href="projets.html" class="mobile-cta-button">View my projects</a>
+            </div>
+        </div>
+        <div class="header-bottom-border"></div>
+    </header>
+
+    <!-- Contact Section -->
+    <main class="main-content">
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <!-- Header with main title -->
+                <div class="contact-header">
+                    <h1 class="contact-title">Let's Work Together</h1>
+                    <p class="contact-subtitle">
+                        Have a project in mind? Feel free to contact me, let's discuss your needs
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left column: Contact information -->
+                    <div class="contact-info">
+                        <!-- Contact section -->
+                        <div class="info-section">
+                            <h3 class="info-title">Contact</h3>
+                            <div class="contact-details">
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="contact-content">
+                                        <h4>Email</h4>
+                                        <p>manuelarakotoarivony@gmail.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div class="contact-content">
+                                        <h4>Phone</h4>
+                                        <p>+261 32 98 329 32</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="contact-content">
+                                        <h4>Location</h4>
+                                <p>0712 L 133 Ambavahadimangatsiaka, Antsirabe I, Madagascar</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social networks section -->
+                        <div class="info-section">
+                            <h3 class="info-title">Follow me</h3>
+                            <p class="social-description">
+                                Find my latest projects and inspirations on social networks
+                            </p>
+                            <div class="social-links">
+                                <a href="https://github.com/Antsa-Manuela" target="_blank" class="social-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://linkedin.com/in/manuela-rakotoarivony" target="_blank" class="social-link">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="mailto:manuelarakotoarivony@gmail.com" class="social-link">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-behance"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Services section -->
+                        <div class="info-section">
+                            <h3 class="info-title">Services</h3>
+                            <ul class="services-list">
+                                <li class="service-item">UI/UX Design</li>
+                                <li class="service-item">Brand Identity</li>
+                                <li class="service-item">Web Design</li>
+                                <li class="service-item">Prototyping</li>
+                                <li class="service-item">Frontend Development</li>
+                                <li class="service-item">Mobile Applications</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Right column: Contact form -->
+                    <div class="contact-form">
+                        <form id="contactForm" class="form">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full name *</label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email *</label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="your@email.com" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject *</label>
+                                <input type="text" id="subject" name="subject" class="form-input" placeholder="What would you like to talk about?" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message *</label>
+                                <textarea id="message" name="message" class="form-textarea" rows="6" placeholder="Describe your project or needs..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-submit">
+                                Send message <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <!-- Newsletter section -->
+                    <div class="footer-section">
+                        <h3 class="footer-title">Newsletter</h3>
+                        <p class="newsletter-text">
+                            Receive my latest projects and design tips
+                        </p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email" class="newsletter-input">
+                            <button type="submit" class="newsletter-btn">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <!-- Navigation section -->
+                    <div class="footer-section">
+                        <h3 class="footer-title">Navigation</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="projets.html">Projects</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Copyright section -->
+                    <div class="footer-section">
+                        <div class="copyright">
+                            <p>© 2025 Manuela Rakotoarivony. Portfolio</p>
+                            <p>Developed with ❤️ in Antsirabe</p>
+                            <div class="footer-legal">
+                                <a href="#">Legal notices</a>
+                                <a href="#">Privacy policy</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Contact section -->
+                <div class="footer-section contact-section">
+                    <h3 class="footer-title">Contact</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-content">
+                                <p>manuelarakotoarivony@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-content">
+                                <p>+261 32 98 329 32</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-content">
+                                <p>0712 L 133 Ambavahadimangatsiaka, Antsirabe I, Madagascar</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Social networks section -->
+                <div class="footer-section social-section">
+                    <h3 class="footer-title">Follow me</h3>
+                    <div class="social-links">
+                        <a href="https://github.com/Antsa-Manuela" target="_blank" class="social-link" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/manuela-rakotoarivony" target="_blank" class="social-link" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:manuelarakotoarivony@gmail.com" class="social-link" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="./pdf/cv.pdf" download="CV_Manuela_Rakotoarivony.pdf" class="social-link" title="Download CV">
+                            <i class="fas fa-file-download"></i>
+                        </a>
+                    </div>
+                    <div class="copyright">
+                        <p>© 2025 Manuela Rakotoarivony</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/header.js"></script>
+    <script src="./js/contact.js"></script>
+</body>
+</html>
