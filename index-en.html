@@ -1,183 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Manuela Rakotoarivony</title>
-    <link rel="stylesheet" href="./css/index.css">
-    <link rel="stylesheet" href="./css/header.css">
-    <link rel="stylesheet" href="./css/accueil.css">
-    <link rel="stylesheet" href="./css/contact.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
-</head>
-<body>
-    <!-- Popup to view CV -->
-    <div id="cvPopup" class="cv-popup">
-        <div class="popup-overlay"></div>
-        <div class="popup-container">
-            <div class="popup-header">
-                <h3>CV - Manuela Rakotoarivony</h3>
-                <button class="popup-close">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-            <div class="popup-content">
-                <iframe src="./pdf/cv.pdf" frameborder="0" class="pdf-viewer"></iframe>
-            </div>
-            <div class="popup-footer">
-                <a href="./pdf/cv.pdf" download="CV_Manuela_Rakotoarivony.pdf" class="btn-popup-download">
-                    <i class="fas fa-download"></i> Download CV
-                </a>
-            </div>
-        </div>
-    </div>
-
-    <!-- Header -->
-    <header class="header">
-        <div class="container">
-            <div class="header-content">
-                <!-- Logo and brand -->
-                <div class="logo-section">
-                    <div class="logo">
-                        <div class="logo-text">
-                            <h1 class="logo-title">Antsa Feno Fitia Manuela</h1>
-                            <p class="logo-subtitle">Developer & Designer</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Navigation -->
-                <nav class="nav">
-                    <ul class="nav-list">
-                        <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
-                        <li class="nav-item"><a href="projets.html" class="nav-link">Projects</a></li>
-                        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
-                    </ul>
-                    
-                    <!-- CTA Button -->
-                    <a href="projets.html" class="cta-button">View my projects</a>
-
-                    <!-- Mobile menu (hamburger) -->
-                    <div class="mobile-menu-btn">
-                        <i class="fas fa-bars"></i>
-                    </div>
-                </nav>
-            </div>
-
-            <!-- Mobile menu -->
-            <div class="mobile-menu">
-                <ul class="mobile-nav-list">
-                    <li class="mobile-nav-item"><a href="index.html" class="mobile-nav-link active">Home</a></li>
-                    <li class="mobile-nav-item"><a href="projets.html" class="mobile-nav-link">Projects</a></li>
-                    <li class="mobile-nav-item"><a href="about.html" class="mobile-nav-link">About</a></li>
-                </ul>
-                <a href="projets.html" class="mobile-cta-button">View my projects</a>
-            </div>
-        </div>
-        <div class="header-bottom-border"></div>
-    </header>
-
-    <!-- Home / Hero Section only -->
-    <main class="main-content">
-        <section class="hero-section" id="home">
-            <div class="container">
-                <div class="hero-content">
-                    <h1 class="hero-title"><span class="highlight" style="font-size: 2.8rem;">Software Engineering</span> Student & UX/UI Designer</h1>
-                    
-                    <p class="hero-description">
-                        Passionate about web/mobile development and interface design. 
-                        I create innovative digital solutions that combine aesthetics and functionality.
-                    </p>
-                </div>
-                
-                <!-- Profile photo with buttons -->
-                <div class="hero-visual">
-                    <div class="profile-container">
-                        <div class="profile-frame">
-                            <div class="profile-photo">
-                                <div class="profile-initials">
-                                    <img src="./img/cv.png" alt="cv photo" width="100%">
-                                </div>
-                            </div>
-                            
-                            <!-- Buttons instead of badges -->
-                            <div class="profile-buttons">
-                                <a href="#" class="btn btn-primary" id="viewCVBtn">
-                                    View CV <i class="fas fa-eye"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <!-- Contact section -->
-                <div class="footer-section contact-section">
-                    <h3 class="footer-title">Contact</h3>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div class="contact-content">
-                                <p>manuelarakotoarivony@gmail.com</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div class="contact-content">
-                                <p>+261 32 98 329 32</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div class="contact-content">
-                                <p>0712 L 133 Ambavahadimangatsiaka, Antsirabe I, Madagascar</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Social networks section -->
-                <div class="footer-section social-section">
-                    <h3 class="footer-title">Follow me</h3>
-                    <div class="social-links">
-                        <a href="https://github.com/Antsa-Manuela" target="_blank" class="social-link" title="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://linkedin.com/in/manuela-rakotoarivony" target="_blank" class="social-link" title="LinkedIn">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a href="mailto:manuelarakotoarivony@gmail.com" class="social-link" title="Email">
-                            <i class="fas fa-envelope"></i>
-                        </a>
-                        <a href="./pdf/cv.pdf" download="CV_Manuela_Rakotoarivony.pdf" class="social-link" title="Download CV">
-                            <i class="fas fa-file-download"></i>
-                        </a>
-                    </div>
-                    <div class="copyright">
-                        <p>© 2025 Manuela Rakotoarivony</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </footer>
-    
-    <script src="./js/header.js"></script>
-    <script src="./js/accueil.js"></script>
-    <script src="./js/contact.js"></script>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Manuela Rakotoarivony | Portfolio</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Serif+Display&family=Dancing+Script:wght@600&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet"><style>:root{--w:#641f22;--c:#f6efe8;--r:#e6c6bd;--i:#2b1a17}
+body{background:var(--c);color:var(--i);font:1.075rem/1.7 Figtree,sans-serif}h2,h3{font-family:'DM Serif Display',serif;color:var(--w)}h2{font-size:2.4rem;margin-bottom:1.5rem}section{padding:4.5rem 0}
+.nav-link,.navbar-brand{color:var(--w)!important;font-weight:600}
+.big{font:clamp(4rem,19vw,15rem)/1 Anton,sans-serif;color:var(--w);text-align:center;margin:0}
+.arch{width:min(300px,80%);aspect-ratio:3/4;object-fit:cover;border-radius:200px 200px 8px 8px;background:var(--r);transform:translateY(-8%)}
+.script{font:2.4rem 'Dancing Script',cursive;color:var(--w)}
+.btn-w{background:var(--w);color:#fff;border-radius:50px;padding:.7rem 1.6rem}.btn-w:hover{background:var(--i);color:#fff}
+.card{background:#fff;border:0;transition:transform .2s}.card:hover{transform:translateY(-6px) rotate(-.6deg)}.card img{aspect-ratio:4/3;object-fit:cover}
+.sticker{display:inline-block;background:var(--r);border:3px solid #fff;border-radius:50px;padding:.4rem 1rem;margin:.3rem;font-weight:700;box-shadow:0 3px 8px #0002;cursor:grab;touch-action:none;user-select:none;position:relative}
+.dark{background:var(--w);color:#fff}.dark h2,.dark a{color:#fff}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}#hello{width:min(360px,85vw);aspect-ratio:1;border-radius:50%;border:10px solid #fff;background:var(--r);color:var(--w);font:3.8rem 'Dancing Script',cursive;rotate:-8deg;box-shadow:0 14px 30px #0005;transition:scale .2s,rotate .3s}#hello:hover{scale:1.05;rotate:6deg}#hello:active{scale:.93}#hello span,#hello small{display:block}#hello small{font:700 1rem Figtree,sans-serif}
+</style></head><body>
+<nav class="navbar navbar-expand-md sticky-top" style="background:var(--c)"><div class="container"><a class="navbar-brand" href="#">Manuela</a><button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#n" aria-label="Menu"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="n"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="#about">About</a></li><li class="nav-item"><a class="nav-link" href="#work">Work</a></li><li class="nav-item"><a class="nav-link" href="#posts">Content</a></li><li class="nav-item"><a class="nav-link" href="#path">Journey</a></li><li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li><li class="nav-item"><a class="nav-link" href="index.html">Français</a></li></ul></div></div></nav>
+<header class="container pt-3"><h1 class="big">PORTFOLIO</h1><div class="row align-items-center"><div class="col-md-7"><p class="script">Hi, I’m Manuela</p><h2>PHP web developer and UX/UI designer</h2><p>I design the interface, then I build it. My goal: tools that are pleasant to use and easy to understand.</p><a class="btn btn-w me-2 mb-2" href="#work">See my work</a><a class="btn btn-outline-dark rounded-pill mb-2" href="pdf/cv.pdf" download>Download my CV</a></div><div class="col-md-5 text-center pt-5"><img class="arch" src="img/cv.png" alt="Manuela Rakotoarivony"></div></div></header>
+<section id="about" class="bg-white"><div class="container"><h2>My toolbox</h2><p>Grab a sticker and move it around.</p><span class="sticker" style="rotate:-6deg">PHP</span><span class="sticker" style="rotate:-3deg">Laravel</span><span class="sticker" style="rotate:0deg">Vue.js</span><span class="sticker" style="rotate:3deg">JavaScript</span><span class="sticker" style="rotate:6deg">Python</span><span class="sticker" style="rotate:-6deg">React Native</span><span class="sticker" style="rotate:-3deg">Bootstrap</span><span class="sticker" style="rotate:0deg">MySQL</span><span class="sticker" style="rotate:3deg">PostgreSQL</span><span class="sticker" style="rotate:6deg">Figma</span><span class="sticker" style="rotate:-6deg">Photoshop</span><span class="sticker" style="rotate:-3deg">Illustrator</span><span class="sticker" style="rotate:0deg">Java</span><span class="sticker" style="rotate:3deg">C++</span><span class="sticker" style="rotate:6deg">UML</span><p class="mt-4">I speak Malagasy and French (DALF C1), and I’m learning English.</p></div></section>
+<section id="work"><div class="container"><h2>Selected work</h2><div class="row g-4"><div class="col-md-6 col-lg-4"><div class="card h-100 p-2"><img src="img/projects/ivak1.PNG" class="card-img-top" alt="i.vak" loading="lazy"><div class="card-body"><h3>i.vak</h3><p>A school directory for the regional education office: an admin website and a public mobile app.</p><button class="btn btn-w" data-bs-toggle="modal" data-bs-target="#m0">View project</button></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100 p-2"><img src="img/projects/ebook1.png" class="card-img-top" alt="e.book.kely" loading="lazy"><div class="card-body"><h3>e.book.kely</h3><p>My degree project: compare and book hotels in Vakinankaratra, then talk with hosts.</p><button class="btn btn-w" data-bs-toggle="modal" data-bs-target="#m1">View project</button></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100 p-2"><img src="img/projects/madassur1.png" class="card-img-top" alt="Mad’Assur" loading="lazy"><div class="card-body"><h3>Mad’Assur</h3><p>A platform helping Malagasy companies find, compare and contact insurers.</p><button class="btn btn-w" data-bs-toggle="modal" data-bs-target="#m2">View project</button></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100 p-2"><img src="img/projects/tempos1.png" class="card-img-top" alt="TempOps" loading="lazy"><div class="card-body"><h3>TempOps</h3><p>Mock-ups for an electronic document signing app.</p><button class="btn btn-w" data-bs-toggle="modal" data-bs-target="#m3">View project</button></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100 p-2"><img src="img/projects/gosafetrip1.PNG" class="card-img-top" alt="Gosafetrip" loading="lazy"><div class="card-body"><h3>Gosafetrip</h3><p>Interfaces for a travel insurance platform using AI.</p><button class="btn btn-w" data-bs-toggle="modal" data-bs-target="#m4">View project</button></div></div></div><div class="col-md-6 col-lg-4"><div class="card h-100 p-2"><img src="img/projects/defi1.png" class="card-img-top" alt="Défi Assurance" loading="lazy"><div class="card-body"><h3>Défi Assurance</h3><p>Mock-up of a service guiding companies through their insurance contracts.</p><button class="btn btn-w" data-bs-toggle="modal" data-bs-target="#m5">View project</button></div></div></div></div></div></section>
+<section id="posts"><div class="container"><h2>My Facebook content</h2><p>Posts I wrote for Asmae Madagascar.</p><button class="btn btn-outline-dark rounded-pill me-2 mb-3" data-f="all">All</button><button class="btn btn-outline-dark rounded-pill me-2 mb-3" data-f="j2a">J2A project</button><button class="btn btn-outline-dark rounded-pill me-2 mb-3" data-f="day">International days</button><div class="row g-4"><div class="col-sm-6 col-lg-4 post" data-g="j2a"><div class="card h-100 p-2" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#f1"><img src="img/fb1.jpg" class="card-img-top" alt="World Cleanup Day" loading="lazy"><div class="card-body"><small>19/09/2026</small><h3 class="h4">World Cleanup Day</h3><span class="fw-bold text-decoration-underline">Read</span></div></div></div><div class="col-sm-6 col-lg-4 post" data-g="j2a"><div class="card h-100 p-2" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#f2"><img src="img/fb2.jpg" class="card-img-top" alt="Work free from harassment" loading="lazy"><div class="card-body"><small>08/10/2026</small><h3 class="h4">Work free from harassment</h3><span class="fw-bold text-decoration-underline">Read</span></div></div></div><div class="col-sm-6 col-lg-4 post" data-g="day"><div class="card h-100 p-2" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#f3"><img src="img/fb3.jpg" class="card-img-top" alt="Rural women" loading="lazy"><div class="card-body"><small>15/10/2026</small><h3 class="h4">Rural women</h3><span class="fw-bold text-decoration-underline">Read</span></div></div></div><div class="col-sm-6 col-lg-4 post" data-g="j2a"><div class="card h-100 p-2" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#f4"><img src="img/fb4.jpg" class="card-img-top" alt="Two days of co-creation" loading="lazy"><div class="card-body"><small>10/11/2026</small><h3 class="h4">Two days of co-creation</h3><span class="fw-bold text-decoration-underline">Read</span></div></div></div><div class="col-sm-6 col-lg-4 post" data-g="day"><div class="card h-100 p-2" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#f5"><img src="img/fb5.jpg" class="card-img-top" alt="Children’s rights" loading="lazy"><div class="card-body"><small>20/11/2026</small><h3 class="h4">Children’s rights</h3><span class="fw-bold text-decoration-underline">Read</span></div></div></div><div class="col-sm-6 col-lg-4 post" data-g="j2a"><div class="card h-100 p-2" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#f6"><img src="img/fb6.jpg" class="card-img-top" alt="University debate" loading="lazy"><div class="card-body"><small>15/12/2026</small><h3 class="h4">University debate</h3><span class="fw-bold text-decoration-underline">Read</span></div></div></div><div class="col-sm-6 col-lg-4 post" data-g="j2a"><div class="card h-100 p-2" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#f7"><img src="img/fb7.jpg" class="card-img-top" alt="Three years of J2A" loading="lazy"><div class="card-body"><small>16/12/2026</small><h3 class="h4">Three years of J2A</h3><span class="fw-bold text-decoration-underline">Read</span></div></div></div></div></div></section>
+<section id="path" class="bg-white"><div class="container"><h2>My journey</h2><div class="row py-3 border-top"><div class="col-md-3 fw-bold">May – Dec 2026</div><div class="col-md-9"><h3 class="h4">Internship on the J2A project</h3><p class="mb-0">At Asmae Madagascar, I cleaned up databases, ran the project’s Facebook page and designed its materials.</p></div></div><div class="row py-3 border-top"><div class="col-md-3 fw-bold">Sept – Dec 2025</div><div class="col-md-9"><h3 class="h4">Writer and designer at DREN</h3><p class="mb-0">I developed the school directory and unified its interfaces.</p></div></div><div class="row py-3 border-top"><div class="col-md-3 fw-bold">2024 – 2025</div><div class="col-md-9"><h3 class="h4">Software Engineering degree</h3><p class="mb-0">University of Vakinankaratra, Antsirabe.</p></div></div><div class="row py-3 border-top"><div class="col-md-3 fw-bold">Nov 2023 – Jan 2024</div><div class="col-md-9"><h3 class="h4">Design internship at Tempus Donum</h3><p class="mb-0">Website and web app mock-ups in Figma.</p></div></div><div class="row py-3 border-top"><div class="col-md-3 fw-bold">2022 – 2023</div><div class="col-md-9"><h3 class="h4">Training and DALF C1</h3><p class="mb-0">Orange Digital Center, Girls Can Code and Alliance Française.</p></div></div><p class="border-top pt-3">Challenges: ODC Champions 2026, UNESCO Youth Hackathon 2026 and the 2024 eTech hackathon.</p></div></section>
+<section id="contact" class="dark"><div class="container"><div class="row g-5"><div class="col-md-5"><h2>Let’s talk about your project</h2><p><a href="mailto:manuelarakotoarivony@gmail.com">manuelarakotoarivony@gmail.com</a><br>+261 32 98 329 32<br>+261 38 37 156 46<br>Antsirabe, Madagascar<br><a href="https://github.com/Antsa-Manuela">GitHub</a></p></div><div class="col-md-7 text-center align-self-center"><button type="button" id="hello" aria-label="Change the sticker message"><span aria-live="polite">Salama !</span><small>Tap me</small></button></div></div></div></section><div class="modal fade" id="m0" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h3 class="m-0">i.vak</h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><div id="c0" class="carousel slide"><div class=carousel-inner><div class="carousel-item active"><img src="img/projects/ivak1.PNG" class="d-block w-100" alt="i.vak 1" loading="lazy"></div><div class="carousel-item"><img src="img/projects/ivak2.PNG" class="d-block w-100" alt="i.vak 2" loading="lazy"></div><div class="carousel-item"><img src="img/projects/ivak3.PNG" class="d-block w-100" alt="i.vak 3" loading="lazy"></div></div><button class="carousel-control-prev" data-bs-target="#c0" data-bs-slide="prev" aria-label="prev"><span class="carousel-control-prev-icon bg-dark rounded"></span></button><button class="carousel-control-next" data-bs-target="#c0" data-bs-slide="next" aria-label="next"><span class="carousel-control-next-icon bg-dark rounded"></span></button></div><p class="mt-3">A school directory for the regional education office: an admin website and a public mobile app.</p><strong>Vue.js · Laravel · Flutter · MySQL</strong></div></div></div></div><div class="modal fade" id="m1" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h3 class="m-0">e.book.kely</h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><div id="c1" class="carousel slide"><div class=carousel-inner><div class="carousel-item active"><img src="img/projects/ebook1.png" class="d-block w-100" alt="e.book.kely 1" loading="lazy"></div><div class="carousel-item"><img src="img/projects/ebook2.jpg" class="d-block w-100" alt="e.book.kely 2" loading="lazy"></div><div class="carousel-item"><img src="img/projects/ebook3.jpg" class="d-block w-100" alt="e.book.kely 3" loading="lazy"></div></div><button class="carousel-control-prev" data-bs-target="#c1" data-bs-slide="prev" aria-label="prev"><span class="carousel-control-prev-icon bg-dark rounded"></span></button><button class="carousel-control-next" data-bs-target="#c1" data-bs-slide="next" aria-label="next"><span class="carousel-control-next-icon bg-dark rounded"></span></button></div><p class="mt-3">My degree project: compare and book hotels in Vakinankaratra, then talk with hosts.</p><strong>React Native · PHP · MySQL</strong></div></div></div></div><div class="modal fade" id="m2" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h3 class="m-0">Mad’Assur</h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><div id="c2" class="carousel slide"><div class=carousel-inner><div class="carousel-item active"><img src="img/projects/madassur1.png" class="d-block w-100" alt="Mad’Assur 1" loading="lazy"></div><div class="carousel-item"><img src="img/projects/madassur2.png" class="d-block w-100" alt="Mad’Assur 2" loading="lazy"></div><div class="carousel-item"><img src="img/projects/madassur3.png" class="d-block w-100" alt="Mad’Assur 3" loading="lazy"></div></div><button class="carousel-control-prev" data-bs-target="#c2" data-bs-slide="prev" aria-label="prev"><span class="carousel-control-prev-icon bg-dark rounded"></span></button><button class="carousel-control-next" data-bs-target="#c2" data-bs-slide="next" aria-label="next"><span class="carousel-control-next-icon bg-dark rounded"></span></button></div><p class="mt-3">A platform helping Malagasy companies find, compare and contact insurers.</p><strong>Figma · PHP · JavaScript · MySQL</strong></div></div></div></div><div class="modal fade" id="m3" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h3 class="m-0">TempOps</h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><div id="c3" class="carousel slide"><div class=carousel-inner><div class="carousel-item active"><img src="img/projects/tempos1.png" class="d-block w-100" alt="TempOps 1" loading="lazy"></div><div class="carousel-item"><img src="img/projects/tempos2.png" class="d-block w-100" alt="TempOps 2" loading="lazy"></div><div class="carousel-item"><img src="img/projects/tempos3.png" class="d-block w-100" alt="TempOps 3" loading="lazy"></div></div><button class="carousel-control-prev" data-bs-target="#c3" data-bs-slide="prev" aria-label="prev"><span class="carousel-control-prev-icon bg-dark rounded"></span></button><button class="carousel-control-next" data-bs-target="#c3" data-bs-slide="next" aria-label="next"><span class="carousel-control-next-icon bg-dark rounded"></span></button></div><p class="mt-3">Mock-ups for an electronic document signing app.</p><strong>Figma</strong></div></div></div></div><div class="modal fade" id="m4" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h3 class="m-0">Gosafetrip</h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><div id="c4" class="carousel slide"><div class=carousel-inner><div class="carousel-item active"><img src="img/projects/gosafetrip1.PNG" class="d-block w-100" alt="Gosafetrip 1" loading="lazy"></div><div class="carousel-item"><img src="img/projects/gosafetrip2.PNG" class="d-block w-100" alt="Gosafetrip 2" loading="lazy"></div><div class="carousel-item"><img src="img/projects/gosafetrip3.PNG" class="d-block w-100" alt="Gosafetrip 3" loading="lazy"></div></div><button class="carousel-control-prev" data-bs-target="#c4" data-bs-slide="prev" aria-label="prev"><span class="carousel-control-prev-icon bg-dark rounded"></span></button><button class="carousel-control-next" data-bs-target="#c4" data-bs-slide="next" aria-label="next"><span class="carousel-control-next-icon bg-dark rounded"></span></button></div><p class="mt-3">Interfaces for a travel insurance platform using AI.</p><strong>Figma</strong></div></div></div></div><div class="modal fade" id="m5" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h3 class="m-0">Défi Assurance</h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><div id="c5" class="carousel slide"><div class=carousel-inner><div class="carousel-item active"><img src="img/projects/defi1.png" class="d-block w-100" alt="Défi Assurance 1" loading="lazy"></div><div class="carousel-item"><img src="img/projects/defi2.png" class="d-block w-100" alt="Défi Assurance 2" loading="lazy"></div><div class="carousel-item"><img src="img/projects/defi3.png" class="d-block w-100" alt="Défi Assurance 3" loading="lazy"></div></div><button class="carousel-control-prev" data-bs-target="#c5" data-bs-slide="prev" aria-label="prev"><span class="carousel-control-prev-icon bg-dark rounded"></span></button><button class="carousel-control-next" data-bs-target="#c5" data-bs-slide="next" aria-label="next"><span class="carousel-control-next-icon bg-dark rounded"></span></button></div><p class="mt-3">Mock-up of a service guiding companies through their insurance contracts.</p><strong>Figma</strong></div></div></div></div><div class="modal fade" id="f1" tabindex="-1"><div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h3 class="h4 m-0">World Cleanup Day</h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><img src="img/fb1.jpg" class="img-fluid mb-3" alt=""><p>A healthy, safe environment is built together. This post salutes young people acting for their community.</p></div></div></div></div><div class="modal fade" id="f2" tabindex="-1"><div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h3 class="h4 m-0">Work free from harassment</h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><img src="img/fb2.jpg" class="img-fluid mb-3" alt=""><p>In Antsirabe, a workshop gave young people practical ways to recognise, report and prevent harassment at work.</p></div></div></div></div><div class="modal fade" id="f3" tabindex="-1"><div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h3 class="h4 m-0">Rural women</h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><img src="img/fb3.jpg" class="img-fluid mb-3" alt=""><p>Education, training and knowing one’s rights are key for girls and mothers in rural areas.</p></div></div></div></div><div class="modal fade" id="f4" tabindex="-1"><div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h3 class="h4 m-0">Two days of co-creation</h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><img src="img/fb4.jpg" class="img-fluid mb-3" alt=""><p>Twenty participants tested and refined the Life Skills kit so it fits young people’s daily lives.</p></div></div></div></div><div class="modal fade" id="f5" tabindex="-1"><div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h3 class="h4 m-0">Children’s rights</h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><img src="img/fb5.jpg" class="img-fluid mb-3" alt=""><p>Every child deserves to learn, to be protected and to be heard.</p></div></div></div></div><div class="modal fade" id="f6" tabindex="-1"><div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h3 class="h4 m-0">University debate</h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><img src="img/fb6.jpg" class="img-fluid mb-3" alt=""><p>Violence against women and youth employment: institutions, NGOs and young people met in Vatofotsy.</p></div></div></div></div><div class="modal fade" id="f7" tabindex="-1"><div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h3 class="h4 m-0">Three years of J2A</h3><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body"><img src="img/fb7.jpg" class="img-fluid mb-3" alt=""><p>A day of emotion and testimonies closing the first phase and celebrating young people’s achievements.</p></div></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script>document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>document.querySelectorAll('.post').forEach(p=>p.hidden=b.dataset.f!='all'&&p.dataset.g!=b.dataset.f));document.querySelectorAll('[role=button]').forEach(c=>c.onkeydown=e=>{if(e.key=='Enter')c.click()});document.querySelectorAll('.sticker').forEach(s=>{let x=0,y=0,a,b;s.onpointerdown=e=>{a=e.clientX-x;b=e.clientY-y;s.setPointerCapture(e.pointerId)};s.onpointermove=e=>{if(s.hasPointerCapture(e.pointerId)){x=e.clientX-a;y=e.clientY-b;s.style.translate=x+'px '+y+'px'}}})</script><script>{let i=0;const b=document.getElementById('hello'),w=['Salama !','Bonjour !','Hello !','Misaotra !','Merci !'];b.onclick=()=>{i=(i+1)%w.length;b.querySelector('span').textContent=w[i];b.animate([{transform:'rotate(0)'},{transform:'rotate(360deg)'}],matchMedia('(prefers-reduced-motion:reduce)').matches?0:600)}}</script></body></html>
